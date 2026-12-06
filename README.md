@@ -30,21 +30,21 @@ Bid teams lose deals for avoidable reasons: a missed mandatory requirement, an i
 
 ## Application Demonstration 
 
-### Application Overview
+### Application Preview 
 
 The application provides a centralized interface for
 evaluating RFP and RFI responses against client
 requirements and organizational capabilities. Users
 can select an evaluation engine, upload documents,
-and customize evaluation weights.
+and customize evaluation weights. The customization
+helps when trying to achieve or push different types
+of solutions to a client. Which is something that a 
+lot of firms are having trouble with when it comes to 
+agentic and generative solutions. 
 
-[Uploading Pasted 2026-12-06 at 3.45.19 PM.tiff…]()
-
+![Application Overview](screenshots/application-overview.png)
    
-    ### Proposal Evaluation Dashboard
-    ### Requirements and Gap Analysis
-    ### Actionable Recommendations
-    ### Strong vs. Weak Response
+ 
 
 ### Default grading framework
 
