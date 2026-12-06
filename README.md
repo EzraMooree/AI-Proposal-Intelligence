@@ -42,7 +42,8 @@ of solutions to a client. Which is something that a
 lot of firms are having trouble with when it comes to 
 agentic and generative solutions. 
 
-![Application Overview](screenshots/application-overview.png)
+<img width="2760" height="996" alt="application-overview" src="https://github.com/user-attachments/assets/bd4d2467-51cf-4a49-934e-257ea25b07ec" />
+
    
  
 
