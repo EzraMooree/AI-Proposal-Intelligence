@@ -38,7 +38,8 @@ requirements and organizational capabilities. Users
 can select an evaluation engine, upload documents,
 and customize evaluation weights.
 
-![Application Overview](screenshots/application-overview.png)
+[Uploading Pasted 2026-12-06 at 3.45.19 PM.tiff…]()
+
    
     ### Proposal Evaluation Dashboard
     ### Requirements and Gap Analysis
