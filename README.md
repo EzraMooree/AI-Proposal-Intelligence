@@ -28,10 +28,18 @@ Bid teams lose deals for avoidable reasons: a missed mandatory requirement, an i
 | **Recommendations & summary** | Prioritized fixes tied to requirement IDs, generic-language examples, and an executive summary for the bid director. |
 | **Export** | Traceability matrix as CSV; full report as JSON (can be reloaded later without re-running). |
 
-## Application Demonstration       
-    ### Application Overview
-    <img width="1386" height="602" alt="Screenshot 2026-12-06 at 3 40 14 PM" src="https://github.com/user-attachments/assets/f43fc949-d4d8-48d3-82fd-692f72a331c7" />
+## Application Demonstration 
 
+### Application Overview
+
+The application provides a centralized interface for
+evaluating RFP and RFI responses against client
+requirements and organizational capabilities. Users
+can select an evaluation engine, upload documents,
+and customize evaluation weights.
+
+![Application Overview](screenshots/application-overview.png)
+   
     ### Proposal Evaluation Dashboard
     ### Requirements and Gap Analysis
     ### Actionable Recommendations
