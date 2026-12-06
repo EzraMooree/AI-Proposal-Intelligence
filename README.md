@@ -8,6 +8,8 @@ It acts as an independent internal QA reviewer: upload the client's RFP, your dr
 
 ---
 
+
+
 ## Why
 
 Bid teams lose deals for avoidable reasons: a missed mandatory requirement, an implementation timeline that was never stated, a certification the company does not actually hold, or generic copy that any competitor could have written. Reviewing a 40-page response against a 60-page RFP by hand is slow and inconsistent. This tool makes the first review pass fast, evidence-based and repeatable, and leaves the go/no-go decision with a human.
@@ -25,6 +27,15 @@ Bid teams lose deals for avoidable reasons: a missed mandatory requirement, an i
 | **Hallucination / claim check** | Flags credentials, client counts, certifications and figures in the response that the knowledge base does not support or contradicts. |
 | **Recommendations & summary** | Prioritized fixes tied to requirement IDs, generic-language examples, and an executive summary for the bid director. |
 | **Export** | Traceability matrix as CSV; full report as JSON (can be reloaded later without re-running). |
+
+## Application Demonstration       
+    ### Application Overview
+    <img width="1386" height="602" alt="Screenshot 2026-12-06 at 3 40 14 PM" src="https://github.com/user-attachments/assets/f43fc949-d4d8-48d3-82fd-692f72a331c7" />
+
+    ### Proposal Evaluation Dashboard
+    ### Requirements and Gap Analysis
+    ### Actionable Recommendations
+    ### Strong vs. Weak Response
 
 ### Default grading framework
 
